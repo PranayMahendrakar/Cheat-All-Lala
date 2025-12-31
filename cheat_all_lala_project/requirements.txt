@@ -1,0 +1,42 @@
+# ============================================
+# Cheat All Lala - Pranay M
+# Requirements File
+# ============================================
+
+# Core AI Providers
+openai>=1.0.0                  # OpenAI GPT & Whisper API
+google-genai>=0.3.0            # Google Gemini API (new package)
+
+# Audio Capture
+pyaudiowpatch>=0.2.12          # WASAPI Loopback audio capture (Windows)
+numpy>=1.24.0                  # Audio processing
+
+# Hotkeys (Optional but recommended)
+keyboard>=0.13.5               # Global hotkey support
+
+# ============================================
+# Optional Dependencies
+# ============================================
+
+# For building executable
+# pyinstaller>=6.0.0           # Build standalone .exe
+# auto-py-to-exe>=2.4.0        # GUI for PyInstaller
+
+# Alternative audio (fallback)
+# sounddevice>=0.4.6           # Alternative audio capture
+
+# ============================================
+# Installation Commands
+# ============================================
+# 
+# Install all required:
+#   pip install -r requirements.txt
+#
+# Install manually:
+#   pip install openai google-genai pyaudiowpatch numpy keyboard
+#
+# Build executable:
+#   pip install auto-py-to-exe
+#   auto-py-to-exe
+#
+# ============================================

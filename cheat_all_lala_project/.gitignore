@@ -1,0 +1,53 @@
+# ============================================
+# Cheat All Lala - .gitignore
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# PyInstaller
+*.exe
+output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Config (contains API keys - DO NOT COMMIT!)
+config.json
+.cheat_all_lala/
+
+# Logs
+*.log
+sessions/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Icon files (optional - remove if you want to include)
+# *.ico
